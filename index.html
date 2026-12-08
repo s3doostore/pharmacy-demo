@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>صيدلية النور | مستلزمات وعروض - كفر الدوار · نسخة تجريبية</title>
-<meta name="description" content="صيدلية النور، كفر الدوار. عروض الأسبوع، مستلزمات العناية والأطفال والفيتامينات، والطلب على واتساب ويوصلك لحد البيت.">
+<title>صيدلية تجريبية | مستلزمات وعروض - كفر الدوار</title>
+<meta name="description" content="صيدلية تجريبية، كفر الدوار. عروض الأسبوع، مستلزمات العناية والأطفال والفيتامينات، والطلب على واتساب بيوصل للصيدلية على طول.">
 <meta name="theme-color" content="#14532d">
-<meta property="og:title" content="صيدلية النور | عروض ومستلزمات">
+<meta property="og:title" content="صيدلية تجريبية | عروض ومستلزمات">
 <meta property="og:description" content="عروض الأسبوع ومستلزمات العناية والأطفال. اطلب على واتساب.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314532d'/%3E%3Ctext x='32' y='45' font-family='Tahoma' font-size='32' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%D8%B5%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,7 +87,7 @@ body{padding-top:36px}
   <div class="wrap top-in">
     <div class="logo">ص</div>
     <div>
-      <div class="bn">صيدلية النور</div>
+      <div class="bn">صيدلية تجريبية</div>
       <div class="bs">كفر الدوار · من 9 ص لـ 11 م</div>
     </div>
     <a class="wa" id="waTop" href="#" target="_blank" rel="noopener">
@@ -100,7 +100,7 @@ body{padding-top:36px}
 <main class="wrap">
   <div class="hero">
     <h1>كل مستلزماتك من غير ما تنزل</h1>
-    <p>عروض الأسبوع، مستلزمات العناية والأطفال والفيتامينات. اطلب على واتساب، ويوصلك لحد باب البيت في نفس اليوم داخل كفر الدوار.</p>
+    <p>عروض الأسبوع، مستلزمات العناية والأطفال والفيتامينات. اطلب على واتساب، والطلب بيوصل للصيدلية على طول.</p>
     <div class="row">
       <a class="pill" href="#offers">شوف عروض الأسبوع</a>
       <a class="pill line" id="waHero" href="#" target="_blank" rel="noopener">اسأل عن حاجة</a>
@@ -146,7 +146,7 @@ body{padding-top:36px}
   </section>
 
   <footer>
-    <b>صيدلية النور</b><br>
+    <b>صيدلية تجريبية</b><br>
     كفر الدوار، البحيرة · يوميًا من 9 الصبح لـ 11 بالليل<br>
     <a id="waFoot" href="#" target="_blank" rel="noopener" style="color:#14532d;font-weight:700">كلمنا على واتساب</a>
   </footer>
@@ -155,7 +155,7 @@ body{padding-top:36px}
 <div class="toast" id="toast"></div>
 
 <script>
-const SHOP = { name: "صيدلية النور", whatsapp: "201288021721" };
+const SHOP = { name: "صيدلية تجريبية", whatsapp: "201288021721" };
 const wa = t => "https://wa.me/" + SHOP.whatsapp + "?text=" + encodeURIComponent(t);
 const money = n => n.toLocaleString("en-US") + " ج.م";
 
@@ -246,7 +246,7 @@ document.addEventListener("click", e => {
     `السعر: ${money(it.price)}\n\n` +
     `الاسم: \n` +
     `الموبايل: \n` +
-    `العنوان: `;
+    `ملاحظات: `;
   window.open(wa(msg), "_blank", "noopener");
 
   orders.unshift({ name: it.name, price: it.price, status: "جديد", time: new Date().toLocaleString("ar-EG", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) });
