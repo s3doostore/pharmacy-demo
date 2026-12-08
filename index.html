@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>صيدلية النور | مستلزمات وعروض - كفر الدوار</title>
+<title>صيدلية النور | مستلزمات وعروض - كفر الدوار · نسخة تجريبية</title>
 <meta name="description" content="صيدلية النور، كفر الدوار. عروض الأسبوع، مستلزمات العناية والأطفال والفيتامينات، والطلب على واتساب ويوصلك لحد البيت.">
 <meta name="theme-color" content="#14532d">
 <meta property="og:title" content="صيدلية النور | عروض ومستلزمات">
@@ -19,7 +19,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo","Segoe U
 button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:820px;margin:0 auto;padding:0 16px}
-header.top{position:sticky;top:0;z-index:20;background:rgba(245,249,246,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:36px;z-index:20;background:rgba(245,249,246,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;gap:10px;height:58px}
 .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,var(--accent),var(--accent2));color:#fff;font-weight:800;display:grid;place-items:center;font-size:19px;flex:0 0 auto}
 .bn{font-weight:800;font-size:16px;line-height:1.2}
@@ -74,9 +74,14 @@ footer{margin-top:26px;padding:18px 0 26px;border-top:1px solid var(--line);text
 footer b{color:var(--ink);font-size:13.5px}
 .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#132018;color:#fff;font-size:13px;font-weight:600;padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;z-index:40;max-width:86vw;text-align:center}
 .toast.is-on{opacity:1;transform:translate(-50%,0)}
+/* demo banner */
+.demo-bar{position:fixed;top:0;inset-inline:0;z-index:200;height:36px;display:flex;align-items:center;justify-content:center;gap:6px;background:#1b1b1f;color:#ffd54a;font-size:12.5px;font-weight:800;text-align:center;padding:0 10px;line-height:1.2;box-shadow:0 2px 12px rgba(0,0,0,.28)}
+.demo-bar b{color:#fff;font-weight:900}
+body{padding-top:36px}
 </style>
 </head>
 <body>
+<div class="demo-bar" role="note"><b>نسخة تجريبية</b> &middot; DEMO &middot; البيانات والأسعار والمواعيد للعرض فقط</div>
 
 <header class="top">
   <div class="wrap top-in">
@@ -123,11 +128,12 @@ footer b{color:var(--ink);font-size:13.5px}
   </section>
 
   <section id="reviews">
-    <div class="sec-head"><h2>تقييمات العملاء</h2><span>آخر 3 تقييمات</span></div>
+    <div class="sec-head"><h2>تقييمات العملاء (أمثلة)</h2><span>أمثلة للعرض</span></div>
+    <p class="note" style="margin:0 0 10px">التقييمات دي أمثلة توضيحية من إعدادنا، مش تقييمات عملاء حقيقيين.</p>
     <div class="rev">
-      <div class="card"><div class="who"><div class="av">ن</div><div><b>نهى م.</b><small>أوردر 2 ديسمبر</small></div></div><div class="stars">★★★★★</div><p>طلبت على الواتساب 9 بالليل ووصلني تاني يوم الصبح. الأسعار أحسن من غيرها والسعر اللي على الموقع هو اللي دفعتُه.</p></div>
-      <div class="card"><div class="who"><div class="av">م</div><div><b>مصطفى ر.</b><small>أوردر 27 نوفمبر</small></div></div><div class="stars">★★★★★</div><p>بعتلهم صورة الروشتة وردّوا عليّ بالمتاح والبديل. وفروا عليّ مشوار.</p></div>
-      <div class="card"><div class="who"><div class="av">س</div><div><b>سارة ع.</b><small>أوردر 21 نوفمبر</small></div></div><div class="stars">★★★★☆</div><p>عروض حلوة على مستلزمات البيبي. كان نفسي يبقى فيه اختيار استلام من الفرع أسرع.</p></div>
+      <div class="card"><div class="who"><div class="av">ن</div><div><b>نهى م.</b><small>مثال · أوردر 2 ديسمبر</small></div></div><div class="stars">★★★★★</div><p>طلبت على الواتساب 9 بالليل ووصلني تاني يوم الصبح. الأسعار أحسن من غيرها والسعر اللي على الموقع هو اللي دفعتُه.</p></div>
+      <div class="card"><div class="who"><div class="av">م</div><div><b>مصطفى ر.</b><small>مثال · أوردر 27 نوفمبر</small></div></div><div class="stars">★★★★★</div><p>بعتلهم صورة الروشتة وردّوا عليّ بالمتاح والبديل. وفروا عليّ مشوار.</p></div>
+      <div class="card"><div class="who"><div class="av">س</div><div><b>سارة ع.</b><small>مثال · أوردر 21 نوفمبر</small></div></div><div class="stars">★★★★☆</div><p>عروض حلوة على مستلزمات البيبي. كان نفسي يبقى فيه اختيار استلام من الفرع أسرع.</p></div>
     </div>
   </section>
 
